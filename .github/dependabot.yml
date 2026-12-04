@@ -11,6 +11,7 @@ updates:
           - minor
           - patch
     ignore:
+      - dependency-name: "Microsoft.Build"
       - dependency-name: "Microsoft.Build.*"
 
   - package-ecosystem: dotnet-sdk
