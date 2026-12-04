@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-04
+
+### Changed
+
+- Bump `System.CommandLine` to 3.0.0. The help output now shows `cycle` as the
+  command name, and a missing-argument error names the missing argument (#93).
+- Bump the `Microsoft.Extensions` packages to 11.0.0 (#95).
+- Bump `Microsoft.Build` and `Microsoft.Build.Framework` to 17.14.28,
+  `Microsoft.SourceLink.GitHub` to 11.0.100, `Meziantou.Analyzer`, and
+  `Microsoft.NET.Test.Sdk` (#92, #94, #99).
+- Bump the local tools `dotnet-stryker` to 5.2.0 and
+  `dotnet-reportgenerator-globaltool` to 5.6.1 (#99).
+- Stop dependabot from proposing `Microsoft.Build` updates (#100).
+
 ## [0.3.0] - 2026-11-11
 
 ### Changed
@@ -121,7 +135,8 @@ This is the last release that supports .NET 8.
 
 - Initial release of `cycle`, an affected-project resolver for .NET CI.
 
-[Unreleased]: https://github.com/jensk-dev/dotnet-cycle/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/jensk-dev/dotnet-cycle/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/jensk-dev/dotnet-cycle/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/jensk-dev/dotnet-cycle/compare/v0.2.5...v0.3.0
 [0.2.5]: https://github.com/jensk-dev/dotnet-cycle/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/jensk-dev/dotnet-cycle/compare/v0.2.3...v0.2.4
