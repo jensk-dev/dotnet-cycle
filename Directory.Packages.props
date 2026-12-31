@@ -20,9 +20,9 @@
     <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
     <PackageVersion Include="Shouldly" Version="4.3.0" />
     <PackageVersion Include="NSubstitute" Version="6.2.0" />
-    <PackageVersion Include="FsCheck" Version="3.6.0" />
-    <PackageVersion Include="FsCheck.Xunit.v3" Version="3.6.0" />
-    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.362" />
+    <PackageVersion Include="FsCheck" Version="3.6.1" />
+    <PackageVersion Include="FsCheck.Xunit.v3" Version="3.6.1" />
+    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.367" />
     <PackageVersion Include="MinVer" Version="7.0.0" />
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.101" />
   </ItemGroup>
