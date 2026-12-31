@@ -4,20 +4,20 @@
     "net10.0": {
       "FsCheck.Xunit.v3": {
         "type": "Direct",
-        "requested": "[3.6.0, )",
-        "resolved": "3.6.0",
-        "contentHash": "rIR16Wi63jv4e5tOGkyyCZ9nMyhZc2CRuWLxIdFrBJ22zuvJ6zzAL/F1b2157J1lV6WGdBjOlGeMDryw4ECBSg==",
+        "requested": "[3.6.1, )",
+        "resolved": "3.6.1",
+        "contentHash": "KGrbutL+PY34ZuaUB5TLQuoqsTc3xv/26tslulMZOfLv26JTFdI/B4YpNTQrLaUBeadOyPri8ah9ReL/lBMS1A==",
         "dependencies": {
           "FSharp.Core": "5.0.2",
-          "FsCheck": "[3.6.0]",
+          "FsCheck": "[3.6.1]",
           "xunit.v3.extensibility.core": "[4.0.0, 5.0.0)"
         }
       },
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.362, )",
-        "resolved": "3.0.362",
-        "contentHash": "/HeB5mHXr5oL0TjU/96jCDMh7KDNrmxJQbSSeActdpv+4wK6NfB+HPwEXPAr5fG44V/3BYm3VdjTJXYPwvyORQ=="
+        "requested": "[3.0.367, )",
+        "resolved": "3.0.367",
+        "contentHash": "DJSRffp4TBACMpUWYfzAW0zrztDsCWw563T2QpwH1cQG3mJ7/vSK/9o2fc4AINGBTxOuCAHCj8ymcWvR5/n7ow=="
       },
       "Microsoft.NET.Test.Sdk": {
         "type": "Direct",
@@ -284,9 +284,9 @@
       },
       "FsCheck": {
         "type": "CentralTransitive",
-        "requested": "[3.6.0, )",
-        "resolved": "3.6.0",
-        "contentHash": "XjZ5sWf/QKLqB9aMKG7FvrT/8Ak2fPo0ygRstindBWZWU8P3EcmvYJ5UkX0daIL4+bZeaiD9ThkftGlIx3ZewQ==",
+        "requested": "[3.6.1, )",
+        "resolved": "3.6.1",
+        "contentHash": "1L4MdyFQWxsnfIYHt6stPsKMPLqoi5jU89Ag025vo2Koq2Dp8m9GaGCt4dfFQ7hef0O7kaOcetBo3CTYSixMwg==",
         "dependencies": {
           "FSharp.Core": "5.0.2"
         }
